@@ -1,26 +1,26 @@
 class Workmux < Formula
   desc "Opinionated workflow tool that orchestrates git worktrees and tmux"
   homepage "https://github.com/raine/workmux"
-  version "0.1.282"
+  version "0.1.283"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/raine/workmux/releases/download/v0.1.282/workmux-darwin-arm64.tar.gz"
-      sha256 "47a5e1fea7e150c3fc24cb713fe444077b44272ca0c4033fe7cc3e3a3e236b2f"
+      url "https://github.com/raine/workmux/releases/download/v0.1.283/workmux-darwin-arm64.tar.gz"
+      sha256 "8d5c44522ad4b2ab7f70dc953be25e37c91888192eda9e676665be313634c99f"
     else
-      url "https://github.com/raine/workmux/releases/download/v0.1.282/workmux-darwin-amd64.tar.gz"
-      sha256 "dd4b9206ff0a47dea2a82a4a31536ea18a08c3802bb012d327d33080824fb007"
+      url "https://github.com/raine/workmux/releases/download/v0.1.283/workmux-darwin-amd64.tar.gz"
+      sha256 "48d72a1b484f76118e96337682f802752bfcc5279aaf91a797ad1e5af5b39647"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/raine/workmux/releases/download/v0.1.282/workmux-linux-arm64.tar.gz"
-      sha256 "80e2f99589fd1078aa62ee578b698a7fe8f24996254bd3576b10ab472c892100"
+      url "https://github.com/raine/workmux/releases/download/v0.1.283/workmux-linux-arm64.tar.gz"
+      sha256 "48f2b601d2e97beee74883605591e0410e1deb1b289a789dfca7102bc7ea5263"
     else
-      url "https://github.com/raine/workmux/releases/download/v0.1.282/workmux-linux-amd64.tar.gz"
-      sha256 "f8e304f457a1e0b47c6c3317113d6eb1fcd44df46f233cc836e2615279bb94ee"
+      url "https://github.com/raine/workmux/releases/download/v0.1.283/workmux-linux-amd64.tar.gz"
+      sha256 "f60d5cd6723f2e1566574605475bec6e132ca79e0feaeff35c2409d53e455477"
     end
   end
 
